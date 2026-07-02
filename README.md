@@ -1,1 +1,1 @@
-# next-word-prediction-lstm
+# Next word prediction using stacked lstm
